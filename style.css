@@ -34,6 +34,7 @@ html
     margin: 0;
     scrollbar-width: none;
     scroll-behavior: smooth;
+    
 
 }
 
@@ -94,7 +95,16 @@ h2{
     height: 65px;
     max-height: 65px;
     z-index: 10;
+    display: flex;
+   
 
+}
+
+.bar{
+
+  width: 100%;
+  justify-content: start;
+  display: flex;
 }
 
 ul {
@@ -104,15 +114,17 @@ ul {
     margin: 0;
     padding: 0;
     overflow: hidden;
+     flex: 1;
+    
 
 
 }
 
 ul li
 {
-    
     display: flex;
     float: left;
+   
     
 
 }
@@ -122,7 +134,6 @@ ul li a
  
     top: 0;
     font-size: 25px;
-    
     border-right: 1px solid rgb(0, 0, 0);
     padding-left: 10px;
     padding-right: 10px;
@@ -132,6 +143,7 @@ ul li a
     display: flex;
     text-decoration: none;
     color: black;
+    width: 100%;
 
 
 
@@ -359,7 +371,7 @@ button {
 
 .ehclogo {
     display: block;
-    width: 450px;
+    width: 35vw;
     position: absolute;
     top: 20px;
     left: -80px;  
