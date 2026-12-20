@@ -4,41 +4,108 @@
     <meta charset="UTF-8" />
     <title>Eastridge Hackclub</title>
     <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://unpkg.com/@hackclub/theme/dist/hackclub.css" />
+    <script type="module" src="https://unpkg.com/@hackclub/theme/dist/hackclub.js"></script>
+    <link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"/>
+  
   </head>
   <body>
         <section class="navbar">
             <div class="bar"> 
               <ul>        
                 <li><a style="padding: 0;"><img src="Assets/icon-square.png" class="logo"></a></li>
-                <li><a href="#intro" class="home" style="padding-right: 340px;">HOME</a></li>
-                <li><a href="#infosec"class="info">INFO</a></li>
-                <li><a class="leaders">LEADERS</a></li>
-                <li><a class="projects" style="border-right: none;">PROJECTS</a></li>
+                <li><a style="color: black; text-decoration: none; padding-right: 340px;" href="#intro" class="home">HOME</a></li>
+                <li><a style="color: black; text-decoration: none;"href="#infosec"class="info">INFO</a></li>
+                <li><a style="color: black; text-decoration: none;" href="#leadersec" class="leaders">LEADERS</a></li>
+                <li><a style="color: black; text-decoration: none; border-right: none;"href="#projectsec" class="projects">PROJECTS</a></li>
 
               </ul>    
             </div>
         </section>
         <section id="intro">
         <img src="Assets/bitmap.png" class="ehclogo">
-        <h1 class="welcome">Welcome to <br> ehc. <br>  <div class="hpbuttons">  <button class="hclink ui-btn" style="color:rgb(255, 255, 255);"><span>Explore Hackclub</span></button>
-        <button style="color: rgb(255, 255, 255);" class="email ui-btn"><span>Email us</span></button> </h2>
+        <h1 style="border-bottom: none;" class="welcome">Welcome to <br> ehc. <br>  <div class="hpbuttons">  <button onclick="gotohc()" class="hclink ui-btn" style="color:rgb(255, 255, 255);"><span>Explore Hackclub</span></button>
+        <button onclick="window.location.href='mailto:rochackclub@gmail.com'" style="color: rgb(255, 255, 255);" class="email ui-btn"><span>Email us</span></button> </h2>
         </div>
         </section>
-        <section style="font-size: 30px;"id="infosec" class="infodump">
-          <h1>What's a hackclub?</h1>
+        <section style="font-size: 25px; display: grid; place-items: start;"id="infosec" class="infodump">
+          <div class="border-fit"> 
+          <h1 style="margin-bottom: 0px; font-size: 45px;">What's a hackclub?</h1>
+          </div>
+          <p style="place-self: end;" class="rant">blah blah blah 
+          blahblah blahblah blahblah blahblah blahblah blahblah
+           blahblah blahblah blahblah blahblah blah
+          blah blahblah blahblah blahblah blahblah blahblah blah
+        blah blahblah blahblah blahblah blahblah blah <br> You can find our meeting days/hours <a style="color: rgb(46, 255, 140);">here</a></p>
+        </section>
+        <section style="font-size: 30px; display: grid; place-items: end;" id="leadersec" class="infodump" >
+          <div class="border-fit">
+            <h1 style=" margin-bottom: 0px; font-size: 55px;">Our leaders.</h1>
+          </div>
+          <h2 style="place-self: start;">
+            Alexa B.
+          </h2>
           <p class="rant">blah blah blah 
           blahblah blahblah blahblah blahblah blahblah blahblah
            blahblah blahblah blahblah blahblah blah
           blah blahblah blahblah blahblah blahblah blahblah blah
         blah blahblah blahblah blahblah blahblah blah</p>
+          <h2 style="place-self: end;">
+            Mr.Salamone
+          </h2>
+          <p class="rant" style="place-self: end; text-align: end;">blah blah blah 
+          blahblah blahblah blahblah blahblah blahblah blahblah
+           blahblah blahblah blahblah blahblah blah
+          blah blahblah blahblah blahblah blahblah blahblah blah
+        blah blahblah blahblah blahblah blahblah blah</p>
+        <h2 style="place-self: start;">Become a leader</h2>
+        <p class="rant">blah blah blah 
+          blahblah blahblah blahblah blahblah blahblah blahblah
+           blahblah blahblah blahblah blahblah blah
+          blah blahblah blahblah blahblah blahblah blahblah blah
+        blah blahblah blahblah blahblah blahblah blah</p>
         </section>
-        <section style="font-size: 30px;" id="leadersec" class="infodump" >
-          <h1>Our leaders</h1>
+        <section style="  display: flex; place-items: start; flex-direction: column;" id="projectsec">
+          <div class="border-fit">
+            <h1 style="text-align: center; margin-bottom: 5px; font-size: 50px; font-family: 'Zarathustra'; font-weight: 400;">Projects.</h1>
+          </div>
+          <div class="swiper mySwiper">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <h3 style="margin-bottom: 30px;">
+                  Chipper
+                </h3>
+                <hc-polaroid src="Assets/chipperpolaroid.png" caption="Students built an interpeter for a programming lanugage know as CHIP-8. This lanugage was the foundation of many mirco-computers during the 70's and 80's .In return they won a programmable mini gameboy."></hc-polaroid>
+              </div>
+              <div class="swiper-slide">
+                <h3 style="margin-bottom: 30px;">Playhouse</h3>
+                <hc-polaroid src="Assets/polaroid.png" caption="Student modeled, print, painted, and built a playhouse, the theme was their choice. The playhouse was built for a &quot;smiski&quot;, which they were shipped as a reward for completing their project."></hc-polaroid>
+              </div>
+            </div>
+             <div class="swiper-button-prev"></div>
+             <div class="swiper-button-next"></div>
+          </div>
+        </section>     
+
+    
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script> 
+    <script>
+
+          var swiper = new Swiper('.mySwiper', {
+          navigation: {
+          nextEl: '.swiper-button-next',
+          prevEl: '.swiper-button-prev',
+        },
+      });
+
+      function gotohc()
+      {
+        window.open("https://hackclub.com");
+      }
 
 
-
-        </section>
-
-    <script src="script.js"></script>
+    </script> 
   </body>
 </html>
