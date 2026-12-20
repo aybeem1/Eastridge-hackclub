@@ -380,7 +380,6 @@ button {
 h2 {
 
  margin-block-end: 5px;
-
 }
 
 .border-fit{
@@ -402,7 +401,8 @@ h2 {
     text-wrap: wrap;
     white-space: normal;
     margin: 5px;
-    margin-left: 10px;
+    margin-bottom: 20px;
+    margin-left: 0px;
     font-weight: 500;
 
 
